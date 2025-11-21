@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meghana Poduval | AI & Automation Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="profile-gate" id="profile-gate">
+      <div class="gate-content">
+        <h1>Who’s viewing?</h1>
+        <div class="profiles">
+          <button class="profile-card search" data-profile="recruiter">
+            <span class="icon icon-search"></span>
+            <p>Recruiter</p>
+          </button>
+          <button class="profile-card client" data-profile="client">
+            <span class="icon icon-monitor"></span>
+            <p>Client</p>
+          </button>
+          <button class="profile-card meghana" data-profile="meghana">
+            <span class="icon icon-brain"></span>
+            <p>Meghana</p>
+          </button>
+          <button class="profile-card guest" data-profile="guest">
+            <span class="icon icon-monitor"></span>
+            <p>Guest</p>
+          </button>
+          <button class="profile-card add" data-profile="add">
+            <span class="icon icon-plus"></span>
+            <p>Add Profile</p>
+          </button>
+        </div>
+        <button class="manage-btn" data-profile="manage">Manage Profiles</button>
+      </div>
+    </div>
+
+    <div class="viewport" id="portfolio-app">
+      <nav class="nav-bar">
+        <div class="nav-left">
+          <a class="brand" href="#">MEGHANA</a>
+          <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#projects">AI Projects</a></li>
+            <li><a href="#skills">Tech Stack</a></li>
+            <li><a href="#experience">Experience</a></li>
+          </ul>
+        </div>
+        <div class="nav-right">
+          <button aria-label="Search" class="icon-btn">
+            <span class="icon icon-search"></span>
+          </button>
+          <button aria-label="Notifications" class="icon-btn">
+            <span class="icon icon-bell"></span>
+          </button>
+          <div class="profile-chip">
+            <span class="icon icon-brain"></span>
+            <span>MP</span>
+          </div>
+        </div>
+      </nav>
+
+      <header id="home" class="hero-banner">
+        <div class="hero-overlay">
+          <div class="hero-pill-row">
+            <span class="match">99% Match</span>
+            <span class="year">2025</span>
+            <span class="badge">HD</span>
+          </div>
+          <h1>Multi-Agent Dev Assistant</h1>
+          <p class="hero-description">
+            A GenAI application utilizing multi-agent systems to convert prompts
+            into production-ready code. Features specialized Dev, Reviewer, and
+            Tester agents that automate generation, analysis, and validation.
+          </p>
+          <div class="hero-cta">
+            <a class="primary" href="#projects">
+              <span class="icon icon-play"></span>
+              View Code
+            </a>
+            <a class="secondary" href="#projects">
+              <span class="icon icon-info"></span>
+              More Info
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="row" aria-label="Trending AI Projects" id="projects">
+          <div class="row-header">
+            <h2>Trending AI Projects</h2>
+            <span>Swipe through production-grade experiments</span>
+          </div>
+          <div class="card-row">
+            <article
+              class="info-card purple"
+              data-title="Multi-Agent Dev Assistant"
+              data-match="99% Match"
+              data-year="2025"
+              data-badge="HD"
+              data-description="A GenAI application that coordinates Dev, Reviewer, and Tester agents to convert prompts into production-ready code with automated reviews and validation."
+              data-meta="GenAI · Agents · Cursor"
+              data-category="AI Project"
+              data-stack="Python,Cursor,Multi-agent systems,Prompt engineering"
+              data-github="https://github.com/MeghanaPoduval29"
+              data-link="https://github.com/MeghanaPoduval29"
+            >
+              <p class="eyebrow">GenAI · Agents</p>
+              <h3>Multi-Agent Dev Assistant</h3>
+            </article>
+            <article
+              class="info-card green"
+              data-title="Resume Q&A Bot"
+              data-match="98% Match"
+              data-year="2025"
+              data-badge="HD"
+              data-description="Interactive LangChain + RAG bot that answers natural-language questions grounded in resume content, deployed with Streamlit."
+              data-meta="Python · LangChain · Streamlit"
+              data-category="RAG Application"
+              data-stack="LangChain,RAG,OpenAI,Streamlit"
+              data-github="https://github.com/MeghanaPoduval29"
+              data-link="https://github.com/MeghanaPoduval29/resume_q-a_RAG"
+            >
+              <p class="eyebrow">RAG · LangChain</p>
+              <h3>Resume Q&A Bot</h3>
+            </article>
+            <article
+              class="info-card blue"
+              data-title="Fairness in Assessment"
+              data-match="97% Match"
+              data-year="2025"
+              data-badge="HD"
+              data-description="Evaluated five transformer models for fairness in automatic essay scoring; RoBERTa-large achieved the best fairness score (R² = 0.0087)."
+              data-meta="MSc Thesis · King’s College London"
+              data-category="Responsible AI"
+              data-stack="NLP,Transformers,PyTorch,Optuna"
+              data-github="https://github.com/MeghanaPoduval29"
+              data-linkedin="http://www.linkedin.com/in/meghana-poduval-41bb86192"
+              data-link="https://github.com/MeghanaPoduval29/fairness-in-automatic-assessment"
+            >
+              <p class="eyebrow">Responsible AI</p>
+              <h3>Fairness in Assessment</h3>
+            </article>
+            <article
+              class="info-card red"
+              data-title="Customer Churn Analysis"
+              data-match="95% Match"
+              data-year="2023"
+              data-badge="HD"
+              data-description="Built a classification pipeline that predicts churn at 71% accuracy and flags high-risk customers for proactive retention."
+              data-meta="Python · pandas · Classification"
+              data-category="Data Science"
+              data-stack="pandas,Classification,EDA,Model evaluation"
+              data-github="https://github.com/MeghanaPoduval29"
+              data-link="https://github.com/meghanapoduval"
+            >
+              <p class="eyebrow">ML · Insights</p>
+              <h3>Customer Churn Analysis</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="row" aria-label="Tech Stack & Tools" id="stack">
+          <div class="row-header">
+            <h2>Tech Stack & Tools</h2>
+            <span>Languages, frameworks, and automation platforms</span>
+          </div>
+          <div class="scroll-row">
+            <button class="scroll-btn prev" aria-label="Previous tools" data-target="stack-track">
+              <span>&lsaquo;</span>
+            </button>
+            <div class="card-row horizontal" id="stack-track">
+              <article
+              class="info-card gradient-blue"
+                data-title="Python"
+                data-match="Core Skill"
+                data-year="Programming Language"
+                data-badge="Stack"
+                data-description="Primary language across AI experimentation, automation, and production deployments."
+                data-meta="Programming Languages"
+                data-category="Tech Stack"
+                data-stack="Python,Data Structures,Algorithms"
+              >
+                <p class="eyebrow">Programming</p>
+                <h3>Python</h3>
+              </article>
+              <article
+                class="info-card gradient-orange"
+                data-title="PyTorch"
+                data-match="Power Skill"
+                data-year="Framework"
+                data-badge="DL"
+                data-description="Transformer fine-tuning, computer vision prototyping, and Optuna-powered hyperparameter search."
+                data-meta="Frameworks"
+                data-category="Tech Stack"
+                data-stack="PyTorch,Transformers,Optuna"
+              >
+                <p class="eyebrow">Framework</p>
+                <h3>PyTorch</h3>
+              </article>
+              <article
+                class="info-card gradient-gold"
+                data-title="scikit-learn"
+                data-match="Power Skill"
+                data-year="Framework"
+                data-badge="ML"
+                data-description="Classic ML modeling for baselines, feature engineering, and evaluation pipelines."
+                data-meta="Frameworks"
+                data-category="Tech Stack"
+                data-stack="scikit-learn,Classical ML,Evaluation"
+              >
+                <p class="eyebrow">Framework</p>
+                <h3>scikit-learn</h3>
+              </article>
+              <article
+                class="info-card gradient-magenta"
+                data-title="Keras"
+                data-match="Power Skill"
+                data-year="Framework"
+                data-badge="DL"
+                data-description="Rapid prototyping of deep learning architectures on top of TensorFlow."
+                data-meta="Frameworks"
+                data-category="Tech Stack"
+                data-stack="Keras,TinyML,TensorFlow"
+              >
+                <p class="eyebrow">Framework</p>
+                <h3>Keras</h3>
+              </article>
+              <article
+                class="info-card gradient-green"
+                data-title="Hugging Face"
+                data-match="Power Skill"
+                data-year="Framework"
+                data-badge="NLP"
+                data-description="Fine-tuned transformer families, leveraged RAG pipelines, and shared evaluation recipes for fairness research."
+                data-meta="Frameworks"
+                data-category="Tech Stack"
+                data-stack="Transformers,RAG,NLP"
+              >
+                <p class="eyebrow">Framework</p>
+                <h3>Hugging Face</h3>
+              </article>
+              <article
+                class="info-card purple"
+                data-title="TensorFlow"
+                data-match="Power Skill"
+                data-year="Framework"
+                data-badge="DL"
+                data-description="Production-ready deployments, TinyML workloads, and Keras high-level APIs."
+                data-meta="Frameworks"
+                data-category="Tech Stack"
+                data-stack="TensorFlow,Keras,TinyML"
+              >
+                <p class="eyebrow">Framework</p>
+                <h3>TensorFlow</h3>
+              </article>
+              <article
+                class="info-card blue"
+                data-title="pandas"
+                data-match="Data Skill"
+                data-year="Data"
+                data-badge="DS"
+                data-description="Data wrangling, feature engineering, and exploratory data analysis."
+                data-meta="Data Manipulation"
+                data-category="Tech Stack"
+                data-stack="pandas,EDA,Feature Engineering"
+              >
+                <p class="eyebrow">Data</p>
+                <h3>pandas</h3>
+              </article>
+              <article
+                class="info-card green"
+                data-title="NumPy"
+                data-match="Data Skill"
+                data-year="Data"
+                data-badge="DS"
+                data-description="Vectorized computations for ML pipelines and preprocessing."
+                data-meta="Data Manipulation"
+                data-category="Tech Stack"
+                data-stack="NumPy,Vectorization,Linear Algebra"
+              >
+                <p class="eyebrow">Data</p>
+                <h3>NumPy</h3>
+              </article>
+              <article
+                class="info-card gradient-orange"
+                data-title="Data Preprocessing"
+                data-match="Process"
+                data-year="Data"
+                data-badge="Prep"
+                data-description="Cleaning, normalization, augmentation, and feature scaling for robust modeling."
+                data-meta="Data Manipulation"
+                data-category="Tech Stack"
+                data-stack="Data preprocessing,Normalization,Feature Scaling"
+              >
+                <p class="eyebrow">Data</p>
+                <h3>Data Preprocessing</h3>
+              </article>
+              <article
+                class="info-card gradient-gold"
+                data-title="Transformer Models"
+                data-match="AI Dev"
+                data-year="AI"
+                data-badge="NLP"
+                data-description="Fine-tuned RoBERTa, GPT, and other transformer-based architectures for fairness and automation use cases."
+                data-meta="AI Development"
+                data-category="Tech Stack"
+                data-stack="Transformers,Fine-tuning,NLP"
+              >
+                <p class="eyebrow">AI Dev</p>
+                <h3>Transformer Models</h3>
+              </article>
+              <article
+                class="info-card gradient-magenta"
+                data-title="Fine-tuning LLMs"
+                data-match="AI Dev"
+                data-year="AI"
+                data-badge="LLM"
+                data-description="Specialized workflows for adapting foundation models to resume Q&A, fairness research, and automation."
+                data-meta="AI Development"
+                data-category="Tech Stack"
+                data-stack="LLM fine-tuning,Prompt Engineering"
+              >
+                <p class="eyebrow">AI Dev</p>
+                <h3>Fine-tuning LLMs</h3>
+              </article>
+              <article
+                class="info-card gradient-green"
+                data-title="Hyperparameter Tuning"
+                data-match="AI Dev"
+                data-year="AI"
+                data-badge="Opt"
+                data-description="Optuna- and grid-search-driven optimization for DL models."
+                data-meta="AI Development"
+                data-category="Tech Stack"
+                data-stack="Hyperparameter tuning,Optuna,Search"
+              >
+                <p class="eyebrow">AI Dev</p>
+                <h3>Hyperparameter Tuning</h3>
+              </article>
+              <article
+                class="info-card purple"
+                data-title="Cross Validation"
+                data-match="AI Dev"
+                data-year="AI"
+                data-badge="Eval"
+                data-description="K-fold and stratified cross validation for trustworthy model evaluation."
+                data-meta="AI Development"
+                data-category="Tech Stack"
+                data-stack="Cross Validation,Evaluation"
+              >
+                <p class="eyebrow">AI Dev</p>
+                <h3>Cross Validation</h3>
+              </article>
+              <article
+                class="info-card blue"
+                data-title="RAG"
+                data-match="AI Dev"
+                data-year="AI"
+                data-badge="GenAI"
+                data-description="Retrieval Augmented Generation pipelines for grounded AI assistants."
+                data-meta="AI Development"
+                data-category="Tech Stack"
+                data-stack="RAG,LangChain,Vector Stores"
+              >
+                <p class="eyebrow">AI Dev</p>
+                <h3>RAG</h3>
+              </article>
+              <article
+                class="info-card red"
+                data-title="n8n"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="Core automation platform for LMS launches, AI agents, and workflow orchestration."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="n8n,Workflows,Automation"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>n8n</h3>
+              </article>
+              <article
+                class="info-card gradient-orange"
+                data-title="Make.com"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="Used to cut investment operations workload by more than 50%."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="Make.com,Low-code Automation"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>Make.com</h3>
+              </article>
+              <article
+                class="info-card gradient-gold"
+                data-title="Zapier"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="Rapid automation prototypes integrating SaaS ecosystems."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="Zapier,Automation"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>Zapier</h3>
+              </article>
+              <article
+                class="info-card gradient-magenta"
+                data-title="Firebase Studio"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="Used to build AI-powered ATS with resume parsing and shortlisting."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="Firebase Studio,ATS Automation"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>Firebase Studio</h3>
+              </article>
+              <article
+                class="info-card gradient-green"
+                data-title="lovable.dev"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="Low-code assistant for stitching automation MVPs."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="lovable.dev,Automation"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>lovable.dev</h3>
+              </article>
+              <article
+                class="info-card purple"
+                data-title="Cursor"
+                data-match="Automation"
+                data-year="Automation"
+                data-badge="Ops"
+                data-description="IDE + AI pair programmer powering the multi-agent development assistant."
+                data-meta="Automation Tools"
+                data-category="Tech Stack"
+                data-stack="Cursor,Multi-agent systems"
+              >
+                <p class="eyebrow">Automation</p>
+                <h3>Cursor</h3>
+              </article>
+              <article
+                class="info-card blue"
+                data-title="Communication Skills"
+                data-match="Soft Skill"
+                data-year="Soft Skills"
+                data-badge="Human"
+                data-description="Clear storytelling across executive and engineering audiences."
+                data-meta="Soft Skills"
+                data-category="Tech Stack"
+                data-stack="Communication,Stakeholder management"
+              >
+                <p class="eyebrow">Soft Skills</p>
+                <h3>Communication</h3>
+              </article>
+              <article
+                class="info-card green"
+                data-title="Team Player"
+                data-match="Soft Skill"
+                data-year="Soft Skills"
+                data-badge="Human"
+                data-description="Collaborative contributor across cross-functional pods."
+                data-meta="Soft Skills"
+                data-category="Tech Stack"
+                data-stack="Teamwork,Collaboration"
+              >
+                <p class="eyebrow">Soft Skills</p>
+                <h3>Team Player</h3>
+              </article>
+              <article
+                class="info-card gradient-orange"
+                data-title="Problem-Solving"
+                data-match="Soft Skill"
+                data-year="Soft Skills"
+                data-badge="Human"
+                data-description="Structured problem solving bringing AI/automation to ambiguous challenges."
+                data-meta="Soft Skills"
+                data-category="Tech Stack"
+                data-stack="Problem Solving,Analytical Thinking"
+              >
+                <p class="eyebrow">Soft Skills</p>
+                <h3>Problem Solving</h3>
+              </article>
+              <article
+                class="info-card gradient-gold"
+                data-title="Neural Networks"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="AI"
+                data-description="Design, training, and evaluation for CV and NLP workloads."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Neural networks,CV,NLP"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Neural Networks</h3>
+              </article>
+              <article
+                class="info-card gradient-magenta"
+                data-title="Computer Vision"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="AI"
+                data-description="Detection models, TinyML deployments, and dataset curation."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Computer Vision,TinyML"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Computer Vision</h3>
+              </article>
+              <article
+                class="info-card gradient-green"
+                data-title="NLP"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="AI"
+                data-description="Transformer-based NLP, fairness evaluation, and RAG."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="NLP,Transformers,RAG"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>NLP</h3>
+              </article>
+              <article
+                class="info-card purple"
+                data-title="Statistics & Probability"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="Math"
+                data-description="Statistical inference guiding experimentation and evaluation."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Statistics,Probability"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Statistics & Probability</h3>
+              </article>
+              <article
+                class="info-card blue"
+                data-title="Model Evaluation"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="Eval"
+                data-description="Designing fairness metrics, KPI dashboards, and monitoring."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Model evaluation,Fairness,Monitoring"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Model Evaluation</h3>
+              </article>
+              <article
+                class="info-card green"
+                data-title="Linear Algebra"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="Math"
+                data-description="Foundation for ML, optimization, and TinyML deployments."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Linear Algebra,Optimization"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Linear Algebra</h3>
+              </article>
+              <article
+                class="info-card gradient-orange"
+                data-title="Regression"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="ML"
+                data-description="Predictive modeling for business forecasting and churn analytics."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Regression,Prediction"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Regression</h3>
+              </article>
+              <article
+                class="info-card gradient-gold"
+                data-title="Clustering"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="ML"
+                data-description="Customer segmentation and behavior profiling."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Clustering,Segmentation"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Clustering</h3>
+              </article>
+              <article
+                class="info-card gradient-magenta"
+                data-title="Docker"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="Ops"
+                data-description="Containerized ML services and automation workloads."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Docker,Containers"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Docker</h3>
+              </article>
+              <article
+                class="info-card gradient-green"
+                data-title="Kubernetes"
+                data-match="Additional"
+                data-year="Additional Skills"
+                data-badge="Ops"
+                data-description="Production-grade orchestration for TinyML solutions and detection models."
+                data-meta="Additional Skills"
+                data-category="Tech Stack"
+                data-stack="Kubernetes,Orchestration,TinyML"
+              >
+                <p class="eyebrow">Additional</p>
+                <h3>Kubernetes</h3>
+              </article>
+            </div>
+            <button class="scroll-btn next" aria-label="Next tools" data-target="stack-track">
+              <span>&rsaquo;</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="row" aria-label="Experience" id="experience">
+          <div class="row-header">
+            <h2>Experience Chronicles</h2>
+            <span>Roles that shaped the craft</span>
+          </div>
+          <div class="card-row wrap">
+            <article
+              class="info-card gradient-slate"
+              data-title="Automation Developer"
+              data-match="100% Match"
+              data-year="Aug 2025 – Present"
+              data-badge="Now Streaming"
+              data-description="Launching an LMS powered by n8n workflows, mastering prompt engineering for automation, and experimenting with emerging no-code/low-code AI tools."
+              data-meta="LevelUp Management Consultancy · Dubai"
+              data-category="Automation"
+              data-stack="n8n,LMS Design,Prompt Engineering"
+              data-linkedin="http://www.linkedin.com/in/meghana-poduval-41bb86192"
+            >
+              <p class="eyebrow">LevelUp Consultancy</p>
+              <h3>Automation Developer</h3>
+            </article>
+            <article
+              class="info-card blue"
+              data-title="AI & Automation Analyst"
+              data-match="98% Match"
+              data-year="Mar 2025 – Jun 2025"
+              data-badge="Feature"
+              data-description="Cut investment operations effort by over 50% with Make.com workflows, shipped a financial AI agent pushing WhatsApp updates, and automated ATS screening using Firebase Studio."
+              data-meta="Lord Investments Group / Luna PR · Dubai"
+              data-category="Automation"
+              data-stack="Make.com,Firebase Studio,WhatsApp API"
+              data-linkedin="http://www.linkedin.com/in/meghana-poduval-41bb86192"
+            >
+              <p class="eyebrow">Lord Investments Group · Luna PR</p>
+              <h3>AI & Automation Analyst</h3>
+            </article>
+            <article
+              class="info-card purple"
+              data-title="Advanced App Engineering Analyst"
+              data-match="96% Match"
+              data-year="Jul 2022 – Jul 2023"
+              data-badge="Feature"
+              data-description="Containerized TinyML applications on Kubernetes, troubleshot orchestration issues, trained bespoke detection models, and managed AWS Kinesis ingestion for Snowball Edge."
+              data-meta="Accenture · Bengaluru"
+              data-category="Engineering"
+              data-stack="Kubernetes,TinyML,AWS Kinesis"
+              data-linkedin="http://www.linkedin.com/in/meghana-poduval-41bb86192"
+              data-github="https://github.com/MeghanaPoduval29"
+            >
+              <p class="eyebrow">Accenture · Bengaluru</p>
+              <h3>Advanced App Engineering Analyst</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="row" id="events">
+          <div class="row-header">
+            <h2>Events & Certifications</h2>
+            <span>Workshops and credentials</span>
+          </div>
+          <div class="card-row wrap">
+            <article
+              class="info-card blue"
+              data-title="Microsoft Reactor AI Conference"
+              data-match="Workshop"
+              data-year="London · 2024"
+              data-badge="Event"
+              data-description="Immersive workshop with Microsoft MVPs exploring GenAI adoption roadmaps."
+              data-meta="Events"
+              data-category="Workshop"
+              data-stack="GenAI,Strategy,Community"
+            >
+              <p class="eyebrow">Workshop</p>
+              <h3>Microsoft Reactor</h3>
+            </article>
+            <article
+              class="info-card gradient-gold"
+              data-title="Automation Anywhere Certified Essentials RPA Professional"
+              data-match="Certification"
+              data-year="Aug 2022"
+              data-badge="RPA"
+              data-description="Credentialed on Automation Anywhere fundamentals for enterprise RPA."
+              data-meta="Certifications"
+              data-category="Certification"
+              data-stack="Automation Anywhere,RPA"
+            >
+              <p class="eyebrow">Certification</p>
+              <h3>RPA Professional</h3>
+            </article>
+            <article
+              class="info-card gradient-green"
+              data-title="NASSCOM Certified Security Analyst · Gold"
+              data-match="Certification"
+              data-year="Aug 2021"
+              data-badge="Security"
+              data-description="Gold-level recognition for security analytics and defensive operations."
+              data-meta="Certifications"
+              data-category="Certification"
+              data-stack="Security Analysis,Threat Modeling"
+            >
+              <p class="eyebrow">Certification</p>
+              <h3>Security Analyst</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="row" id="education">
+          <div class="row-header">
+            <h2>Origin Story · Education</h2>
+            <span>Degrees, certifications, and workshops</span>
+          </div>
+          <div class="card-row wrap">
+            <article
+              class="info-card red"
+              data-title="MSc Artificial Intelligence"
+              data-match="Graduate Feature"
+              data-year="Sept 2023 – Jan 2025"
+              data-badge="Thesis"
+              data-description="Coursework in Neural Networks, Computer Vision, Deep Learning, NLP, and Data Mining. Thesis focused on 'Fairness in Automatic Assessment' using transformer models."
+              data-meta="King’s College London"
+              data-category="Education"
+              data-stack="Neural networks,Computer Vision,NLP,Data Mining"
+              data-github="https://github.com/MeghanaPoduval29"
+            >
+              <p class="eyebrow">King’s College London</p>
+              <h3>MSc Artificial Intelligence</h3>
+            </article>
+            <article
+              class="info-card blue"
+              data-title="B.Tech CSE (Bioinformatics)"
+              data-match="Undergrad Feature"
+              data-year="Jul 2018 – Aug 2022"
+              data-badge="Major"
+              data-description="Specialization in Bioinformatics with strong footing in Python, DS&A, Machine Learning, and foundational AI."
+              data-meta="Vellore Institute of Technology"
+              data-category="Education"
+              data-stack="Python,DS&A,Machine Learning"
+              data-github="https://github.com/MeghanaPoduval29"
+            >
+              <p class="eyebrow">VIT · Vellore</p>
+              <h3>B.Tech CSE (Bioinformatics)</h3>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <div class="modal" id="info-modal" aria-hidden="true">
+        <div class="modal-content">
+          <button class="close-modal" aria-label="Close details">&times;</button>
+          <div class="modal-pill-row">
+            <span class="match-pill" id="modal-match"></span>
+            <span id="modal-year"></span>
+            <span class="badge" id="modal-badge"></span>
+          </div>
+          <h3 id="modal-title">Title</h3>
+          <p class="modal-meta" id="modal-meta"></p>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-links" id="modal-links"></div>
+          <div class="modal-tags" id="modal-tags"></div>
+        </div>
+      </div>
+
+      <footer class="footer" id="contact">
+        <div class="footer-links">
+          <a href="mailto:meghanapoduval@gmail.com">meghanapoduval@gmail.com</a>
+          <a href="tel:+971552420025">+971 55 242 0025</a>
+        </div>
+        <div class="footer-icons">
+          <a
+            href="https://github.com/MeghanaPoduval29"
+            target="_blank"
+            aria-label="GitHub"
+            class="icon-btn solid"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 .5C5.373.5 0 5.873 0 12.515c0 5.302 3.438 9.8 8.207 11.387.6.113.793-.267.793-.593 0-.293-.01-1.07-.017-2.1-3.338.739-4.042-1.65-4.042-1.65-.546-1.412-1.333-1.79-1.333-1.79-1.09-.764.082-.748.082-.748 1.205.086 1.84 1.268 1.84 1.268 1.07 1.86 2.807 1.324 3.492 1.012.108-.8.418-1.324.762-1.63-2.665-.31-5.466-1.37-5.466-6.092 0-1.346.467-2.446 1.235-3.307-.124-.31-.535-1.56.118-3.255 0 0 1.004-.33 3.291 1.263a11.134 11.134 0 0 1 5.987 0c2.286-1.593 3.289-1.263 3.289-1.263.655 1.695.244 2.945.12 3.255.77.861 1.233 1.961 1.233 3.307 0 4.734-2.806 5.778-5.479 6.082.43.378.814 1.125.814 2.27 0 1.64-.015 2.962-.015 3.362 0 .328.19.71.8.59C20.565 22.31 24 17.813 24 12.515 24 5.873 18.627.5 12 .5Z"
+              />
+            </svg>
+          </a>
+          <a
+            href="http://www.linkedin.com/in/meghana-poduval-41bb86192"
+            target="_blank"
+            aria-label="LinkedIn"
+            class="icon-btn solid"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19 0h-14C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5Zm-9 19H7v-8h3v8Zm-1.5-9.213a1.736 1.736 0 1 1 0-3.472 1.736 1.736 0 0 1 0 3.472Zm11.5 9.213h-3v-4.356c0-1.04-.02-2.378-1.449-2.378-1.45 0-1.673 1.133-1.673 2.302V19h-3v-8h2.879v1.093h.041c.401-.76 1.379-1.561 2.841-1.561 3.041 0 3.6 2.004 3.6 4.609V19Z"
+              />
+            </svg>
+          </a>
+        </div>
+        <p class="tiny">
+          &copy; 2025 Meghana Poduval · Automation Developer & AI Engineer
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
